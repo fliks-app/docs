@@ -376,7 +376,7 @@ A metadata provider is a `process` plugin whose component also exports the `meta
 interface (the `provider` world of the WIT: `search`, `fetch-work`, `fetch-children`,
 `child-stubs`, `find-by`, `fetch-edition`, `fetch-chapters`, `fetch-person`, `person-credits` and
 `list`). A provider that also declares the `scene` capability exports `scene` too (the `scene-provider`
-world). `fetch-children` takes an optional `season`: since `fliks:plugin@3.0.0` a
+world), and one that declares `images` exports `image-provider` too (see [the manifest](/plugins/manifest#the-provider-block-and-the-images-capability)). `fetch-children` takes an optional `season`: since `fliks:plugin@3.0.0` a
 provider built before it no longer links. The SDK's `fliks-plugin-sdk-provider` crate
 (`export_provider!`) wraps this; the fields of the manifest's `provider` block and the record
 shapes are in the core repository's `server/docs/spec/provider-plugins.md`.

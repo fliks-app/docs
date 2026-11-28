@@ -4,7 +4,7 @@ description: Posters, backdrops, cast and details come from provider plugins bun
 ---
 
 > [!SUMMARY]
-> Posters, cast and details come from provider plugins bundled with the server (TMDB and TVDB for video). To fix a wrong match, open the title, **More** > **Metadata** > **Identify**. Metadata refreshes nightly.
+> Posters, cast and details come from provider plugins bundled with the server (TMDB and TVDB for video). To fix a wrong match, open the title, **More** > **Metadata** > **Identify**. To correct a field or an image, use **Edit details**. Metadata refreshes nightly.
 
 ## Fixing a wrong match
 
@@ -77,12 +77,10 @@ on the first 6.0.0 boot. You can then remove them from your compose file.
 
 ## What you can and cannot edit by hand
 
-Movies and series have no free-form editor: their fields (title, synopsis, poster, backdrop) come
-from the matched provider entry, and there is no custom artwork upload. To change them, identify
-the title against a better entry. Comic volumes and issues are the exception: their three-dot
-menu has **Edit details** (and each issue a pencil button) for title, publisher, start year, volume number, overview and, for an issue, its
-number, type and release date, with **Reset to automatic** to go back to the provider values. Books
-let you edit their provider links (**Metadata > Sources**) and series (**Metadata > Edit series**).
+Every kind has an editor: **Edit details** in the title's three-dot menu opens its fields, images
+and credits. An edited field is locked, so refreshes keep it until you restore it. Images can be
+chosen among the providers' proposals or uploaded. See [Edit metadata](/features/edit-metadata).
+Books also let you edit their provider links (**Metadata > Sources**).
 
 ## Cast, crew and people pages
 

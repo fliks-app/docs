@@ -43,7 +43,10 @@ and performers. Other versions of the same album (a deluxe edition, a different 
 into an **Other versions** row. A missing or orphaned album says so with a badge.
 
 The menu has the same **Metadata** (**Identify**, **Refresh metadata**) and **Advanced** entries
-as other titles. See [Libraries](/features/libraries#the-title-page-and-its-actions).
+as other titles. See [Libraries](/features/libraries#the-title-page-and-its-actions). **Edit
+details** corrects the album, and the same entry in a track's menu or on an artist's page
+corrects that track or artist, cover and photo included. A track edit changes the database, not
+the tags of the file. See [Edit metadata](/features/edit-metadata).
 
 > [!CAUTION]
 > **Delete from library** on an album deletes its files from disk. If tracks of another album

@@ -28,15 +28,12 @@ issue, a pencil button to edit it and a three-dot menu.
 
 ## Correct a volume or issue's details
 
-:::details What each edit dialog holds
-Fliks fills these from the files and providers. You can correct them by hand:
-
-- **Edit details** in the volume's three-dot menu opens **Edit volume**: **Title**,
-  **Publisher**, **Start year**, **Volume number**, **Overview**.
-- The pencil on an issue opens **Edit issue**: **Number**, **Sort position**, **Type**
-  (**Issue**, **Annual** or **Special**), **Title**, **Release date**, **Overview**.
-- **Reset to automatic** drops your edit and goes back to the file and provider values.
-:::
+Fliks fills the details from the files and providers. To correct them, use **Edit details** in
+the volume's three-dot menu or the pencil on an issue. The volume has a **Title**,
+**Publisher**, **Year**, **Volume** and **Overview**; the issue a **Number**, **Sort position**,
+**Type** (**Issue**, **Annual** or **Special**), **Title**, **Release date** and **Overview**.
+An edited field is kept across rescans until you restore it, and the volume's cover can be
+changed too. See [Edit metadata](/features/edit-metadata).
 
 The other entries of the three-dot menu (**Metadata > Identify**, **Refresh metadata**,
 **Advanced** ...) are the ones described in [Libraries](/features/libraries#the-title-page-and-its-actions).
