@@ -51,8 +51,8 @@ and **Chapters** for an audiobook.
 The three-dot menu has the usual entries (**Like**, **Add to list**, **Recommend** ...) plus, for
 administrators, **Metadata > Identify**, **Metadata > Refresh metadata**, **Metadata > Sources**
 (link or relink a provider identifier, which refreshes the metadata from that source) and
-**Metadata > Edit series** (set the series and position by hand, or **Use the providers'
-series**). **Advanced > Profiles** is called **Formats and languages** for a book.
+**Edit details** (title, authors, series and position, cover, and the language, publisher,
+pages or narrators of each edition; see [Edit metadata](/features/edit-metadata)). **Advanced > Profiles** is called **Formats and languages** for a book.
 
 The page also offers **Download**, **Share**, **Save offline** on clients that support it, and
 **Send to...** to mail the book to an e-reader.
