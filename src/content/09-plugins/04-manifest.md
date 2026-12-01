@@ -144,11 +144,12 @@ routes declared under it.
 ## The `provider` block and the `images` capability
 
 A metadata provider adds a `provider` block (at most one). Under `kinds` it lists, per media kind
-(`movie`, `series`, `book`, `comic`, `album`), the capabilities it answers for. The full shape is in
-the core repository's `server/docs/spec/provider-plugins.md`.
+(`movie`, `series`, `book`, `comic`, `album`, `podcast`), the capabilities it answers for. The full
+shape is in the core repository's `server/docs/spec/provider-plugins.md`.
 
-The `images` capability lets the metadata editor offer the plugin's pictures as candidates for a
-poster, backdrop, logo, still, cover or photo. A provider that declares it under some kind also
+The `images` capability is declared per kind, for instance `"movie": ["search", "work", "images"]`,
+and the provider is asked for images only of the kinds that list it. It lets the metadata editor
+offer the plugin's pictures as candidates for a poster, backdrop, logo, still, cover or photo. A provider that declares it under some kind also
 exports `image-provider` (the `full-provider` world of the WIT):
 
 ```text
@@ -160,9 +161,9 @@ fetch-images(kind, id, scope, lang) -> json
 - The answer is a JSON array of at most 10 000 objects `{ url, slot, language?, width?, height?,
   score? }`. `slot` is `poster`, `fanart`, `logo`, `still`, `cover` or `photo`, `language` an ISO
   639-1 code and `score` a number, higher being better.
-- A `url` must be https on one of the plugin's `imageHosts`; any other entry is dropped with a
-  warning. A picked image is downloaded by core only through the image store, and there is no
-  import from a free URL.
+- A `url` must be https on one of the plugin's `imageHosts`, or a `plugin:` reference when the
+  plugin also declares `imageBytes`; any other entry is dropped with a warning. A picked image is downloaded by core only through
+  the image store, and there is no import from a free URL.
 - Nothing is cached: each request asks the provider again. The SDK gives `ImageCandidate` and
   `images_json`.
 

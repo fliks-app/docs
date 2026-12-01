@@ -30,8 +30,8 @@ issue, a pencil button to edit it and a three-dot menu.
 
 Fliks fills the details from the files and providers. To correct them, use **Edit details** in
 the volume's three-dot menu or the pencil on an issue. The volume has a **Title**,
-**Publisher**, **Year**, **Volume** and **Overview**; the issue a **Number**, **Sort position**,
-**Type** (**Issue**, **Annual** or **Special**), **Title**, **Release date** and **Overview**.
+**Publisher**, **Start year**, **Volume** and **Overview**; the issue a **Number**, **Sort position**,
+**Type** (**Issue**, **Annual** or **Special**), **Title**, **Air date** and **Overview**.
 An edited field is kept across rescans until you restore it, and the volume's cover can be
 changed too. See [Edit metadata](/features/edit-metadata).
 
