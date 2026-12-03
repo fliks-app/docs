@@ -118,6 +118,30 @@ Both fall back automatically; you won't see an error, just a different path in t
 [Transcoding dashboard](/administration/transcoding-dashboard) than you might expect.
 :::
 
+## Karaoke
+
+Separating the voice from the music for [karaoke](/administration/lyrics-and-karaoke#karaoke) runs
+much faster on a GPU. Windows and macOS need nothing: DirectML and the vendor accelerations come
+with the Windows ML runtime (Windows 11 22H2 and later), Core ML with macOS. The Docker image ships
+the CPU runtime only, so a Linux GPU needs the libraries below. **Settings > Karaoke** then lists
+the accelerations the engine detected; tick the ones to use.
+
+:::details Linux: NVIDIA (CUDA) and AMD (MIGraphX)
+Both need the whole `lib/` directory of one ONNX Runtime release mounted in the container
+(`libonnxruntime.so` with `providers_shared` and `providers_cuda` or `providers_migraphx` beside
+it), and `ORT_DYLIB_PATH` pointing at that `libonnxruntime.so`.
+
+- **NVIDIA**: `cudart`, `cufft`, `curand`, cuDNN 9 and cuBLAS of the CUDA major that ONNX Runtime
+  build targets, on `LD_LIBRARY_PATH`, and a driver recent enough for it.
+- **AMD**: the ROCm and MIGraphX libraries, `--device /dev/kfd --device /dev/dri`, and the
+  `video` and `render` groups. Microsoft publishes no MIGraphX build of ONNX Runtime: build or
+  extract one yourself.
+- **Several GPUs**: the first one is used; `CUDA_VISIBLE_DEVICES` or `HIP_VISIBLE_DEVICES` picks
+  another.
+- **Intel (OpenVINO)**: gives wrong results on Intel GPUs with the current Linux driver, so it
+  stays unticked.
+:::
+
 ## See also
 
 - [Streaming and transcoding](/features/streaming-and-transcoding) for how Fliks decides between

@@ -53,10 +53,10 @@ Karaoke needs a voice separation model before any track can be prepared. Until t
 | **Prepare in the background** | On | Prepares tracks of album libraries at low priority. A status line says whether it is active, active on the optimization workers, waiting for a model or for an acceleration, or paused. |
 | **Also prepare on the processor** | Off | Without a verified acceleration the background pass is off. Tick this to allow the CPU: much slower, and the machine stays busy. |
 | **Download recommended models** | Off | Fetches the recommended lyrics sync model of each language found in your library. |
-| **Lyrics sync quality** | **Standard** | **Standard** picks a model by language. **Quality** times each word on the original track and needs the quality model (w2v-BERT 2.0), otherwise syncing fails until it is downloaded. |
+| **Lyrics sync accuracy** | **Standard** | **Standard** picks a model by language. **High accuracy** times each word on the original track, in every language, with the w2v-BERT 2.0 model; until it is downloaded, **Standard** applies. |
 | **Disk budget (MB)** | 4096 | Oldest stems (the separated voice and instrument files) are removed past this size. Minimum 256. |
 | **Songs waiting per singer** | 2 | How many upcoming songs one person may have in a party that takes turns, from 1 to 20. |
-| **Verified acceleration** | None ticked | The accelerations the engine detected, to tick for the background pass. If none: **No GPU acceleration detected, karaoke runs on the CPU.** **Setup details** explains the runtime libraries each GPU backend needs. OpenVINO is flagged as giving wrong results on Intel GPUs. |
+| **Verified acceleration** | None ticked | The accelerations the engine detected, to tick for the background pass. If none: **No GPU acceleration detected, karaoke runs on the CPU.** **Set up GPU acceleration** opens [Hardware acceleration](/install/hardware-acceleration#karaoke). OpenVINO is flagged as giving wrong results on Intel GPUs. |
 
 On Windows a **Windows ML runtime** block appears when that runtime is missing on the server's machine: it links to Microsoft's download page and has a **Check again** button. The server uses the runtime after its next restart.
 :::
@@ -70,7 +70,7 @@ The top of the list shows **Inference runtime**, **Acceleration**, **Speech reco
 | Group | What it does | Models offered |
 |---|---|---|
 | **Voice separation** | Splits a track into voice and instruments. | Spleeter 2 stems (75 MB). |
-| **Lyrics sync** | Places each word of the lyrics on the sung voice. | wav2vec2 French and English (about 605 MB each), Omnilingual ASR 300M (623 MB), w2v-BERT 2.0 music lyrics (776 MB, the quality model). |
+| **Lyrics sync** | Places each word of the lyrics on the sung voice. | wav2vec2 French and English (about 605 MB each), Omnilingual ASR 300M (623 MB), w2v-BERT 2.0 music lyrics (776 MB, the high-accuracy model). |
 | **Melody** | Reads the notes the voice sings. | SwiftF0 (132 KB). |
 | **Speech recognition** | Times the words when no lyrics sync model exists for the track's language. | Whisper small, 5-bit (181 MB). |
 
