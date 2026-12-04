@@ -36,4 +36,4 @@ If the video is still forwarded to another address after saving, the page says s
 
 - [Environment variables](/install/environment-variables) for `FLIKS_ENGINE_URL` and `FLIKS_ENGINE_TOKEN`.
 - [Hardware acceleration](/install/hardware-acceleration): acceleration is a property of the machine the engine runs on.
-- [Optimization](/administration/optimization#workers) for remote encoding workers, a different mechanism.
+- [Optimization workers](/administration/optimization-workers) for remote encoding workers and playback nodes, a different mechanism.

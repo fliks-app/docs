@@ -84,7 +84,7 @@ How subtitles work per title is on [Subtitles](/features/subtitles).
 |---|---|
 | [Profiles](/administration/optimization#profiles) | The wanted state of files, created from a preset. |
 | [Settings](/administration/optimization#settings) | Time window, what happens to originals, trash retention. |
-| [Workers](/administration/optimization#workers) | The local engine and remote workers. |
+| [Workers](/administration/optimization#workers) | The built-in worker and remote workers. |
 
 ## Advanced
 
