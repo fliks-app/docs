@@ -147,15 +147,20 @@ Time window, what happens to the originals, verification and device sharing.
 
 ## Workers
 
-The server's own local engine always works. Remote workers are optional.
+The server's **Built-in worker** always works. Remote workers are optional.
 
 :::details Workers: add a remote machine
 ![The Workers page](/img/admin-optimize-workers.webp)
 
-The server's own **Local engine** always works. **Connected workers** lists each machine with its last seen time, version and encoders. To add a remote worker, enter a **Name** under **Worker tokens** and press **Create token**. The token is shown once, stored hashed, and can be revoked (its jobs return to the queue). A **How to run a worker** link shows the start command.
+The server's own **Built-in worker** always works. **Available workers** lists each machine with its last seen time, version and encoders. Workers and tokens are collapsible rows: open one to see its details.
 
-A worker has a **Library access** mode: **None (HTTP and upload)** (it reads files over HTTP and uploads its output, which needs the **Public address** set on [General](/administration/general-and-naming#server); the page warns when it is empty) or **Shared folders** (it mounts the library, with **Path mappings** from the server path to the worker path).
+To add a remote worker, enter a **Name** under **Worker tokens** and press **Create token**. A dialog shows the token once, with a copy button; it is stored hashed and can be revoked (its jobs return to the queue). Make one token per machine: a second machine using the same token takes it over and the first one is cut off.
 
+A token has a **Role**: **Background jobs** (optimization jobs), **Video playback** (on-demand playback for the main engine) or **Both**.
+
+A worker has a **Library access** mode: **None (HTTP and upload)** (it reads files over HTTP and uploads its output, both at the worker's own server address; this needs a recent engine, otherwise **Available workers** shows an **Engine update needed** badge and the worker gets no task) or **Shared folders** (it mounts the library, with **Path mappings** from the server path to the worker path).
+
+The start command, https and proxy settings, Docker, Windows and macOS services, playback nodes and self-update are in [Optimization workers](/administration/optimization-workers).
 :::
 
 ## The queue
