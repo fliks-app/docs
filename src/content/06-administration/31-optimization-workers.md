@@ -23,8 +23,9 @@ Create the token in **Settings > Optimization > Workers**: a dialog shows it onc
 FLIKS_WORKER_URL=https://fliks.example.com FLIKS_WORKER_TOKEN=fkw_... fliks-engine
 ```
 
-- Use an `https://` URL outside your LAN. The token and the encoded files travel in it.
-- Set the server's **Public address** in [General settings](/administration/general-and-naming#server): a worker without library access reads files from it.
+- `FLIKS_WORKER_URL` is the server address this machine reaches: a LAN address (`http://` is fine on a LAN) or an `https://` URL off the LAN. The token and the encoded files travel in it. A sub-path URL such as `https://host/fliks` works.
+- A worker with access **None (HTTP and upload)** reads the files from that same address, so it needs no public address. It needs an engine release newer than 1.42.1 (the one after it); a worker on an older engine gets no task and shows an **Engine update needed** badge in **Available workers**.
+- If the proxy in front of the server forwards only some paths, it must also serve `/api/stream/` (the read path) at the worker URL.
 - Behind nginx, set `client_max_body_size 16m;` or more: files are uploaded in 8 MiB pieces.
 - `FLIKS_TRANSCODE_DIR` is the worker's work folder. Keep room for one output per running job.
 
@@ -62,7 +63,7 @@ launchctl bootstrap gui/$UID ~/Library/LaunchAgents/app.fliks.worker.plist
 
 ## Shared folders
 
-A worker that mounts the library (access **Shared folders**) needs path mappings when its paths differ from the server's, for example `/media/films` on the server and `Z:\films` on a Windows worker. Set them on the worker's token. With access **None (HTTP and upload)**, the worker needs no mount: it reads files from the server's public address.
+A worker that mounts the library (access **Shared folders**) needs path mappings when its paths differ from the server's, for example `/media/films` on the server and `Z:\films` on a Windows worker. Set them on the worker's token. With access **None (HTTP and upload)**, the worker needs no mount: it reads files from its `FLIKS_WORKER_URL`.
 
 ## Which machine encodes
 
@@ -92,7 +93,7 @@ FLIKS_WORKER_URL=https://fliks.example.com FLIKS_WORKER_TOKEN=fkw_... FLIKS_NODE
 - The front dials the token's URL on that port: it must be reachable from the main engine. Plain `http://` is accepted only for a private address (loopback, private, link-local, ULA) or a single-label, `.local`, `.lan` or `.home.arpa` host. Off the LAN, put a TLS proxy in front of the listener and use an `https://` URL. The private-host rule only reads the address, it never resolves the name: use an IP literal or a name you control. The URL carries no credentials, query or fragment.
 - The listener answers only the front, with a token the server derives from its secret. It never takes a user credential.
 - The front and every node run the exact same engine version; a node that differs is not used. It follows the front by itself (see [Self-update](#self-update)). The state of each node, its devices and its load are on the **Workers** page.
-- With `pathAccess: shared` the node reads the media at the mapped paths; with `none` it reads over HTTP from the server's public address (set it in General settings: it must be `https://` off the LAN).
+- With `pathAccess: shared` the node reads the media at the mapped paths; with `none` it reads over HTTP from the server's public address (set **Public address** in [General settings](/administration/general-and-naming#server); it must be `https://` off the LAN). Unlike optimization workers, a node still needs it.
 
 ### Self-update
 

@@ -158,7 +158,7 @@ To add a remote worker, enter a **Name** under **Worker tokens** and press **Cre
 
 A token has a **Role**: **Background jobs** (optimization jobs), **Video playback** (on-demand playback for the main engine) or **Both**.
 
-A worker has a **Library access** mode: **None (HTTP and upload)** (it reads files over HTTP and uploads its output, which needs the **Public address** set on [General](/administration/general-and-naming#server); the page warns when it is empty) or **Shared folders** (it mounts the library, with **Path mappings** from the server path to the worker path).
+A worker has a **Library access** mode: **None (HTTP and upload)** (it reads files over HTTP and uploads its output, both at the worker's own server address; this needs a recent engine, otherwise **Available workers** shows an **Engine update needed** badge and the worker gets no task) or **Shared folders** (it mounts the library, with **Path mappings** from the server path to the worker path).
 
 The start command, https and proxy settings, Docker, Windows and macOS services, playback nodes and self-update are in [Optimization workers](/administration/optimization-workers).
 :::
