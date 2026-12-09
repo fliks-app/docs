@@ -279,6 +279,50 @@ const downloadsExtension = {
   },
 };
 
+// Lucide icons for `:::clients` cards, inlined for the same reason as `lucide()`.
+const CLIENT_ICONS = {
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  smartphone: '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>',
+  tv: '<path d="m17 2-5 5-5-5"/><rect width="20" height="15" x="2" y="7" rx="2"/>',
+  monitor: '<rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/>',
+  cast: '<path d="M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><path d="M2 12a9 9 0 0 1 8 8"/><path d="M2 16a5 5 0 0 1 4 4"/><line x1="2" x2="2.01" y1="20" y2="20"/>',
+};
+
+// `:::clients` ... `:::` holds one `icon | [Name](/path) | where to get it | requirement` per line, rendered as cards.
+const clientsExtension = {
+  name: 'clients',
+  level: 'block',
+  start: (src) => src.match(/^:::clients/m)?.index,
+  tokenizer(src) {
+    const m = src.match(/^:::clients[^\n]*\n([\s\S]*?)\n:::[ \t]*(?:\n+|$)/);
+    if (!m) return undefined;
+    const cards = m[1].trim().split(/\n+/).map((line) => {
+      const [icon, link, where, needs] = line.split('|').map((s) => s.trim());
+      const l = link?.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+      if (!CLIENT_ICONS[icon] || !l || !where || !needs) {
+        fail(`${currentFile}: a :::clients line is "icon | [Name](/path) | where | requirement", icon one of ${Object.keys(CLIENT_ICONS).join(', ')}`);
+      }
+      return { icon, name: l[1], href: l[2], where, needs };
+    });
+    return { type: 'clients', raw: m[0], cards };
+  },
+  renderer({ cards }) {
+    const items = cards
+      .map(({ icon, name, href, where, needs }) => {
+        pageLinks.push({ href, file: currentFile });
+        return (
+          `<a class="doc-client" href="${escapeHtml(href)}">` +
+          `<span class="doc-client-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CLIENT_ICONS[icon]}</svg></span>` +
+          `<span class="doc-client-name">${marked.parseInline(name)}</span>` +
+          `<span class="doc-client-where">${marked.parseInline(where)}</span>` +
+          `<span class="doc-client-needs">${marked.parseInline(needs)}</span></a>`
+        );
+      })
+      .join('');
+    return `<div class="doc-clients not-prose">${items}</div>\n`;
+  },
+};
+
 // `:::details Title` ... `:::` folds reference material (field tables, edge cases) under a
 // clickable title. Its body is regular markdown, but can't hold another ::: block.
 const detailsExtension = {
@@ -300,7 +344,7 @@ const detailsExtension = {
 };
 
 const marked = new Marked({ gfm: true, breaks: false });
-marked.use({ renderer: docsRenderer, extensions: [stepsExtension, downloadsExtension, detailsExtension] });
+marked.use({ renderer: docsRenderer, extensions: [stepsExtension, downloadsExtension, clientsExtension, detailsExtension] });
 
 // ---------- read content tree ----------
 
