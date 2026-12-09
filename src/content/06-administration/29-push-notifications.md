@@ -18,6 +18,12 @@ The relay never sees what a notification says: your server encrypts it for the p
 
 To stop, switch **Fliks Relay active** off: every phone subscription of your server is deleted.
 
+## Why the Fliks Relay
+
+Apple and Google deliver a notification to a store app only when it comes from a single sender: the publisher of the app, signed with keys tied to its developer account. Those keys cannot be shipped to every self-hosted server, so thousands of Fliks servers cannot talk to Apple and Google directly.
+
+The Fliks Relay is that single sender. It is a small server hosted on a VPS that receives the encrypted notifications of every Fliks server and hands them to Apple and Google. It stores no notification and no history: it only forwards, and keeps the minimum listed below to know which phone to reach.
+
 :::details What the relay sees
 The relay stores the public key of your server, and for each phone the platform push token and an opaque subscription id. It never sees a notification's content. It keeps no history, IP addresses, server address or version. Apple and Google see the encrypted message and the phone's token, as for any app. The full list is in the [privacy policy](https://github.com/fliks-app/fliks/blob/main/PRIVACY.md#push-notifications).
 :::
