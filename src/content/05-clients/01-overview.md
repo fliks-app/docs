@@ -12,9 +12,9 @@ description: What Fliks runs on, what's shared across every client, and where to
 globe | [Web](/clients/web) | Any browser, at your server's address | Any current browser
 monitor | [Desktop](/clients/desktop) | Mac App Store, or download for Windows, macOS and Linux | macOS 13 (Apple Silicon), Windows, Linux
 smartphone | [iPhone and iPad](/clients/mobile) | App Store | iOS 16.6
-smartphone | [Android](/clients/mobile) | Play Store | Android 7 (API 24)
+smartphone | [Android](/clients/mobile) | Play Store | Android 8.0 (API 26)
 tv | [Apple TV](/clients/apple-tv) | App Store | tvOS 17
-tv | [Android TV](/clients/android-tv) | Play Store | Android 7
+tv | [Android TV](/clients/android-tv) | Play Store | Android 8.0
 tv | [Samsung TV](/clients/samsung-tizen) | Sideload (not yet on Samsung Apps) | Tizen 6.5
 tv | [LG TV](/clients/lg-webos) | LG Content Store | webOS 7.0
 cast | [Chromecast](/clients/chromecast) | Built in, cast from any client above | Any Chromecast device
