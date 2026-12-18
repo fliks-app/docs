@@ -14,7 +14,7 @@ description: Turn on mobile notifications for your users with one switch, and wh
 
 ![Open Fliks Relay and look at the Fliks Relay active switch](/img/push-relay-open-anim.webp)
 
-The relay never sees what a notification says: your server encrypts it for the phone. It is not the connection to [Discord or ntfy](/administration/alerts-to-services), which are separate.
+The relay never sees what a notification says: your server encrypts it for the phone. It is not the connection to [Discord or ntfy](/administration/notifications), which are separate.
 
 To stop, switch **Fliks Relay active** off: every phone subscription of your server is deleted.
 

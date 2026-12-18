@@ -54,6 +54,9 @@ Supported in the body:
   :::
   ```
 
+- Cards: a `:::clients` block with one `icon | [Name](/path) | description | badge` per line. `icon`
+  is a built-in icon name (`globe`, `tv`, `webhook`...) or a logo file under `public`
+  (`/img/services/discord.svg`), shown on a white tile.
 - Step sliders: a `:::steps` block with one image per line, each alt text being that step's caption
   (inline markdown allowed). Use one to show a click path across several screens:
 

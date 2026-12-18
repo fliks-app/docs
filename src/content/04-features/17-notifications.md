@@ -64,4 +64,4 @@ macOS shows the first action button on a notification. On Windows and Linux a cl
 ## See also
 
 - [Push notifications](/administration/push-notifications): what an administrator turns on for phones.
-- [Alerts to Discord, Slack and ntfy](/administration/alerts-to-services): messages to a chat service, not to devices.
+- [Notifications](/administration/notifications): messages to a chat service, not to devices.
