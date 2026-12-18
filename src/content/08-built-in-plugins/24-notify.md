@@ -11,7 +11,7 @@ request is approved), it posts the event as JSON to one HTTPS address of yours. 
 chat relay, a home automation flow or a script that keeps its own log.
 
 Notify is for your own endpoint. For Discord, ntfy and similar services, see
-[Alerts to Discord, Slack and ntfy](/administration/alerts-to-services).
+[Notifications](/administration/notifications).
 
 ## Install and configure
 
@@ -52,5 +52,5 @@ Events carry their data as JSON. `media.imported`, `media.removed`, `request.cre
 
 ## See also
 
-- [Alerts to Discord, Slack and ntfy](/administration/alerts-to-services) for the built-in targets.
+- [Notifications](/administration/notifications) for the built-in targets.
 - [Plugin development](/plugins/overview) for the events a plugin can subscribe to.

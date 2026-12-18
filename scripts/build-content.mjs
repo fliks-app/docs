@@ -286,9 +286,12 @@ const CLIENT_ICONS = {
   tv: '<path d="m17 2-5 5-5-5"/><rect width="20" height="15" x="2" y="7" rx="2"/>',
   monitor: '<rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/>',
   cast: '<path d="M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><path d="M2 12a9 9 0 0 1 8 8"/><path d="M2 16a5 5 0 0 1 4 4"/><line x1="2" x2="2.01" y1="20" y2="20"/>',
+  webhook: '<path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2"/><path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06"/><path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8"/>',
+  plug: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
 };
 
 // `:::clients` ... `:::` holds one `icon | [Name](/path) | where to get it | requirement` per line, rendered as cards.
+// `icon` is a CLIENT_ICONS name or a logo under public (`/img/x.svg`).
 const clientsExtension = {
   name: 'clients',
   level: 'block',
@@ -299,8 +302,9 @@ const clientsExtension = {
     const cards = m[1].trim().split(/\n+/).map((line) => {
       const [icon, link, where, needs] = line.split('|').map((s) => s.trim());
       const l = link?.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
-      if (!CLIENT_ICONS[icon] || !l || !where || !needs) {
-        fail(`${currentFile}: a :::clients line is "icon | [Name](/path) | where | requirement", icon one of ${Object.keys(CLIENT_ICONS).join(', ')}`);
+      const logo = icon?.startsWith('/') && existsSync(path.join(PUBLIC_DIR, icon));
+      if ((!CLIENT_ICONS[icon] && !logo) || !l || !where || !needs) {
+        fail(`${currentFile}: a :::clients line is "icon | [Name](/path) | where | requirement", icon a file under public or one of ${Object.keys(CLIENT_ICONS).join(', ')}`);
       }
       return { icon, name: l[1], href: l[2], where, needs };
     });
@@ -312,7 +316,9 @@ const clientsExtension = {
         pageLinks.push({ href, file: currentFile });
         return (
           `<a class="doc-client" href="${escapeHtml(href)}">` +
-          `<span class="doc-client-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CLIENT_ICONS[icon]}</svg></span>` +
+          (CLIENT_ICONS[icon]
+            ? `<span class="doc-client-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CLIENT_ICONS[icon]}</svg></span>`
+            : `<span class="doc-client-icon doc-client-logo"><img src="${escapeHtml(icon)}" alt="" width="24" height="24"></span>`) +
           `<span class="doc-client-name">${marked.parseInline(name)}</span>` +
           `<span class="doc-client-where">${marked.parseInline(where)}</span>` +
           `<span class="doc-client-needs">${marked.parseInline(needs)}</span></a>`

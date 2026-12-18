@@ -8,7 +8,7 @@ description: The Integrations group of the administration area - Media servers, 
 
 ## Notifications
 
-Alerts to Discord, Slack, ntfy, Gotify or a webhook, and the switch for phone notifications: see [Alerts to Discord, Slack and ntfy](/administration/alerts-to-services) and [Push notifications](/administration/push-notifications).
+Alerts to Discord, Slack, ntfy, Gotify, Apprise or a webhook, and the switch for phone notifications: see [Notifications](/administration/notifications) and [Push notifications](/administration/push-notifications).
 
 ## Media servers
 

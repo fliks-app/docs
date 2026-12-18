@@ -28,7 +28,7 @@ Open **Subtitles > Subtitle providers**, click **Add provider**. Steps: [Subtitl
 
 ## Set up notifications
 
-Open **Integrations > Notifications**. Alerts to Discord or ntfy: [Alerts to Discord, Slack and ntfy](/administration/alerts-to-services). Phone push: [Push notifications](/administration/push-notifications).
+Open **Integrations > Notifications**. Discord, Telegram, ntfy and more: [Notifications](/administration/notifications). Phone push: [Push notifications](/administration/push-notifications).
 
 ## Install a plugin from the catalogue
 
