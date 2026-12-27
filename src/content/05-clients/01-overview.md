@@ -4,7 +4,7 @@ description: What Fliks runs on, what's shared across every client, and where to
 ---
 
 > [!SUMMARY]
-> Pick the client for your screen below: web, iOS, Android, Android TV, Apple TV, Samsung, LG, desktop, or cast to a Chromecast. All of them use the same account and keep your progress in sync.
+> Pick the client for your screen below: web, iOS, Android, Android TV, Apple TV, Samsung, LG, desktop, or cast to a Chromecast. [fliksOS](/fliksos/overview) is coming soon for the other TVs. All of them use the same account and keep your progress in sync.
 
 ## Pick your client
 
@@ -17,6 +17,7 @@ tv | [Apple TV](/clients/apple-tv) | App Store | tvOS 17
 tv | [Android TV](/clients/android-tv) | Play Store | Android 8.0
 tv | [Samsung TV](/clients/samsung-tizen) | Sideload (not yet on Samsung Apps) | Tizen 6.0
 tv | [LG TV](/clients/lg-webos) | LG Content Store | webOS 6.0
+tv | [fliksOS](/fliksos/overview) | A Raspberry Pi or a PC plugged into any TV | Coming soon
 cast | [Chromecast](/clients/chromecast) | Built in, cast from any client above | Any Chromecast device
 :::
 
