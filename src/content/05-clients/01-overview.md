@@ -16,7 +16,7 @@ smartphone | [Android](/clients/mobile) | Play Store | Android 8.0 (API 26)
 tv | [Apple TV](/clients/apple-tv) | App Store | tvOS 17
 tv | [Android TV](/clients/android-tv) | Play Store | Android 8.0
 tv | [Samsung TV](/clients/samsung-tizen) | Sideload (not yet on Samsung Apps) | Tizen 6.0
-tv | [LG TV](/clients/lg-webos) | LG Content Store | webOS 7.0
+tv | [LG TV](/clients/lg-webos) | LG Content Store | webOS 6.0
 cast | [Chromecast](/clients/chromecast) | Built in, cast from any client above | Any Chromecast device
 :::
 

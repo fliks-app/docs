@@ -4,11 +4,11 @@ description: A native webOS app for LG TVs, approved and distributed through the
 ---
 
 > [!SUMMARY]
-> Install Fliks from the LG Content Store on the TV (webOS 7.0 or newer). Sideloading an `.ipk` is for development only.
+> Install Fliks from the LG Content Store on the TV (webOS 6.0 or newer). Sideloading an `.ipk` is for development only.
 
 ## Install and sign in
 
-Install **Fliks** from the **LG Content Store** on the TV (webOS 7.0 or newer). Enter your server's
+Install **Fliks** from the **LG Content Store** on the TV (webOS 6.0 or newer). Enter your server's
 address, then choose [Quick Connect](/features/pairing-and-remote-control#pairing-a-tv-or-new-device-quick-connect)
 and type the code the TV shows on your phone's **Login requests** page.
 
