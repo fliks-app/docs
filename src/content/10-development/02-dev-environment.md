@@ -169,8 +169,8 @@ From `client/`, the same build a target ships is one npm script away:
 |---|---|---|
 | Android (Capacitor) | `npm run cap:build` | Builds the Angular app, then `npx cap sync android`. Open the project in Android Studio with `npm run cap:open`. |
 | iOS (Capacitor) | `npm run cap:build:ios` | Same, opened with `npm run cap:open:ios`. Needs a Mac with Xcode. |
-| Samsung TV (Tizen) | `npm run tizen:build` | Builds against a Chromium 85 browserslist target, then packages an unsigned `.wgt`. Signing it and installing it on a TV go through the Tizen Studio CLI (`tizen package`, `tizen install`), see `client/tizen/README.md`. |
-| LG TV (webOS) | `npm run webos:build` | Same Chromium 85 target, packages an `.ipk`. Install it with the webOS CLI (`ares-install`). |
+| Samsung TV (Tizen) | `npm run tizen:build` | Builds for Chromium 76 (Tizen 6.0): packaging rewrites the CSS and JavaScript for it, then writes an unsigned `.wgt`. Signing it and installing it on a TV go through the Tizen Studio CLI (`tizen package`, `tizen install`), see `client/tizen/README.md`. |
+| LG TV (webOS) | `npm run webos:build` | Same Chromium 76 target, packages an `.ipk`. TVs with a recent browser keep the modern stylesheet. Install it with the webOS CLI (`ares-install`). |
 
 From `desktop/` (first-time setup, the native addon and the vendored
 libmpv, is in `desktop/README.md`):

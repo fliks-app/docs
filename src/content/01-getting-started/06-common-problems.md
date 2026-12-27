@@ -131,7 +131,7 @@ The Chromecast pulls the video straight from the server, so a wrong **Public add
 
 ### The Samsung or LG app won't install
 
-The Samsung app is not on the store yet and needs sideloading; the LG app comes from the LG Content Store (webOS 7.0 and newer). See [Samsung TV](/clients/samsung-tizen#sideloading) and [LG TV](/clients/lg-webos#install-and-sign-in).
+The Samsung app is not on the store yet and needs sideloading; the LG app comes from the LG Content Store (webOS 6.0 and newer). See [Samsung TV](/clients/samsung-tizen#sideloading) and [LG TV](/clients/lg-webos#install-and-sign-in).
 
 ### There is no Download or Cast button on my TV
 
