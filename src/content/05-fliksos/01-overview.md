@@ -16,7 +16,7 @@ Your films, series and music are there, and [your TV's own apps](/fliksos/tv-app
 
 - A **device**: Raspberry Pi 3, 4 or 5, or an Intel or AMD PC.
 - A **TV** with HDMI.
-- A **remote**: the TV's own through HDMI-CEC (Raspberry Pi only), a Bluetooth remote, or a keyboard.
+- A **remote**: a Bluetooth remote, a keyboard, or on a Raspberry Pi the TV's own remote. A PC's HDMI port does not carry the TV remote's buttons.
 - A **Fliks server**: [on another machine](/install/docker), or [on the Raspberry Pi itself](/fliksos/host-a-server).
 
 ## Devices
@@ -29,14 +29,14 @@ Your films, series and music are there, and [your TV's own apps](/fliksos/tv-app
 ## In this section
 
 :::clients
-monitor | [Install](/fliksos/install) | Write the system to a card or a stick | Start here
-tv | [First setup](/fliksos/first-setup) | Remote, network, server and sign-in | Once
-tv | [Using fliksOS](/fliksos/using-it) | Browse and play from the sofa | Daily
-cast | [TV apps and channels](/fliksos/tv-apps) | Your TV's apps and channels | Optional
-globe | [Host your server on the device](/fliksos/host-a-server) | Fliks server on the device | Optional
-plug | [Settings](/fliksos/settings) | Screen, sound, network and remotes | Reference
-webhook | [Updates](/fliksos/updates) | How the device updates | Reference
-smartphone | [Troubleshooting](/fliksos/troubleshooting) | When something does not work | Help
+monitor | [Install](/fliksos/install) | Write the system to a card or a stick
+tv | [First setup](/fliksos/first-setup) | Remote, network, server and sign-in
+tv | [Using fliksOS](/fliksos/using-it) | Browse and play from the sofa
+cast | [TV apps and channels](/fliksos/tv-apps) | Your TV's apps and channels
+globe | [Host your server on the device](/fliksos/host-a-server) | Fliks server on the device
+plug | [Settings](/fliksos/settings) | Screen, sound, network and remotes
+webhook | [Updates](/fliksos/updates) | How the device updates
+smartphone | [Troubleshooting](/fliksos/troubleshooting) | When something does not work
 :::
 
 ## See also

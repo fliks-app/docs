@@ -120,7 +120,7 @@ The server in use, your account and **Sign out**. If the server runs on this dev
 
 **Fan** is only shown on a Raspberry Pi. Pick the GPIO pin that drives your fan's command wire. Fans with two wires only cannot be driven.
 
-![The Fan page with a drawing of the Raspberry Pi board and the list of GPIO pins](/img/fliksos-settings-fan.webp)
+![The Fan page with GPIO 14 selected and its pin marked on the drawing of the Raspberry Pi board](/img/fliksos-settings-fan.webp)
 
 :::details When the fan runs
 It starts at 55 °C and speeds up at 60, 67.5 and 75 °C. A factory reset forgets the pin.
