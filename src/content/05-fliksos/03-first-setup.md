@@ -35,16 +35,20 @@ You need:
 - **Bluetooth** on, and Fliks allowed to use it.
 - The app **signed in to your server**, so it can sign the device in. Without an account, the phone can only make the device your server.
 
-In the app, open the **This device** menu, then **Add a Fliks device**. An app that is not signed in shows **Set up a new device** on its first page. Stay near the TV and follow the phone.
+An app that is not signed in shows **Set up a new device** on its first page: start from there. Stay near the TV.
 
 :::steps
-![The TV waits for your phone: open **This device**, then **Add a Fliks device**](/img/fliksos-first-setup-phone-open.webp)
-![Type the **Bluetooth code** in your phone's Bluetooth window](/img/fliksos-first-setup-phone-bluetooth-code.webp)
-![Type the **Fliks code** in the Fliks app, then choose the Wi-Fi, name and language there](/img/fliksos-first-setup-phone-fliks-code.webp)
-![The TV joins the Wi-Fi, finds the server and signs in](/img/fliksos-first-setup-phone-progress.webp)
-![If asked, approve the sign-in in the app with the code shown](/img/fliksos-first-setup-phone-approve.webp)
-![**All set**](/img/fliksos-first-setup-phone-done.webp)
+![In the Fliks app, tap your avatar, then **This device**](/img/fliksos-phone-setup-1.webp)
+![Tap the menu button at the top left, then **Add a Fliks device**](/img/fliksos-phone-setup-2.webp)
+![The app finds your device. Tap **Set up**](/img/fliksos-phone-setup-3.webp)
+![Type the **code** shown on the TV in the Bluetooth window of your phone](/img/fliksos-phone-setup-4.webp)
+![Choose your Wi-Fi and type its password](/img/fliksos-phone-setup-5.webp)
+![Name the device, then tap **Set up the device**](/img/fliksos-phone-setup-6.webp)
+![The device joins the Wi-Fi, finds the server and signs in](/img/fliksos-phone-setup-7.webp)
+![**All set**](/img/fliksos-phone-setup-8.webp)
 :::
+
+If you closed the app during the setup, open **Add a Fliks device** again and tap **Sign in the device**.
 
 To stop and use the remote, choose **Continue on this device**.
 

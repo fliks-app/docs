@@ -290,7 +290,7 @@ const CLIENT_ICONS = {
   plug: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
 };
 
-// `:::clients` ... `:::` holds one `icon | [Name](/path) | where to get it | requirement` per line, rendered as cards.
+// `:::clients` ... `:::` holds one `icon | [Name](/path) | where to get it | requirement` per line, rendered as cards; the requirement is optional.
 // `icon` is a CLIENT_ICONS name or a logo under public (`/img/x.svg`).
 const clientsExtension = {
   name: 'clients',
@@ -303,8 +303,8 @@ const clientsExtension = {
       const [icon, link, where, needs] = line.split('|').map((s) => s.trim());
       const l = link?.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
       const logo = icon?.startsWith('/') && existsSync(path.join(PUBLIC_DIR, icon));
-      if ((!CLIENT_ICONS[icon] && !logo) || !l || !where || !needs) {
-        fail(`${currentFile}: a :::clients line is "icon | [Name](/path) | where | requirement", icon a file under public or one of ${Object.keys(CLIENT_ICONS).join(', ')}`);
+      if ((!CLIENT_ICONS[icon] && !logo) || !l || !where) {
+        fail(`${currentFile}: a :::clients line is "icon | [Name](/path) | where | requirement (optional)", icon a file under public or one of ${Object.keys(CLIENT_ICONS).join(', ')}`);
       }
       return { icon, name: l[1], href: l[2], where, needs };
     });
@@ -321,7 +321,8 @@ const clientsExtension = {
             : `<span class="doc-client-icon doc-client-logo"><img src="${escapeHtml(icon)}" alt="" width="24" height="24"></span>`) +
           `<span class="doc-client-name">${marked.parseInline(name)}</span>` +
           `<span class="doc-client-where">${marked.parseInline(where)}</span>` +
-          `<span class="doc-client-needs">${marked.parseInline(needs)}</span></a>`
+          (needs ? `<span class="doc-client-needs">${marked.parseInline(needs)}</span>` : '') +
+          '</a>'
         );
       })
       .join('');
