@@ -41,13 +41,14 @@ An app that is not signed in shows **Set up a new device** on its first page: st
 ![In the Fliks app, tap your avatar, then **This device**](/img/fliksos-phone-setup-1.webp)
 ![Tap the menu button at the top left, then **Add a Fliks device**](/img/fliksos-phone-setup-2.webp)
 ![The app finds your device. Tap **Set up**](/img/fliksos-phone-setup-3.webp)
-![Your phone opens a Bluetooth window: type the **Bluetooth code** shown on the TV](/img/fliksos-phone-setup-4.webp)
+![Type the **code** shown on the TV in the Bluetooth window of your phone](/img/fliksos-phone-setup-4.webp)
 ![Choose your Wi-Fi and type its password](/img/fliksos-phone-setup-5.webp)
-![Name the device, type the **Fliks code** shown on the TV, then tap **Set up the device**](/img/fliksos-phone-setup-6.webp)
+![Name the device, then tap **Set up the device**](/img/fliksos-phone-setup-6.webp)
 ![The device joins the Wi-Fi, finds the server and signs in](/img/fliksos-phone-setup-7.webp)
-![If asked, type the code again and tap **Sign in the device**](/img/fliksos-phone-setup-8.webp)
-![**All set**](/img/fliksos-phone-setup-9.webp)
+![**All set**](/img/fliksos-phone-setup-8.webp)
 :::
+
+If you closed the app during the setup, open **Add a Fliks device** again and tap **Sign in the device**.
 
 To stop and use the remote, choose **Continue on this device**.
 
