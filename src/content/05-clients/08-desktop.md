@@ -17,10 +17,12 @@ that run the *server* are in [Install](/install/windows).) It plays through an e
 
 ### Windows
 
-Download the installer and run it. Windows 10 or later, x64.
+Download the installer and run it. Windows 10 or later. Take the ARM version for a PC with an ARM
+processor (Snapdragon).
 
 :::downloads
 Fliks Client v{version} for Windows | Fliks-Client-{version}-Setup.exe
+Fliks Client v{version} for Windows on ARM | Fliks-Client-{version}-arm64-Setup.exe
 :::
 
 ### macOS

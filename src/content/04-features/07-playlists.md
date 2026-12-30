@@ -130,4 +130,5 @@ On iOS, Android and the desktop app, a playlist can keep itself downloaded to th
 
 - [Sharing and social](/features/sharing-and-social) for following, recommending content to a
   specific person, and public profiles.
+- [The video queue](/player/queue) to line up what you watch next, without making a playlist.
 - [Offline downloads](/features/offline-downloads) for automatic playlist downloads in detail.

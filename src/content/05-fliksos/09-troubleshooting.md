@@ -76,6 +76,8 @@ Go to **Settings**, **System**, **Troubleshooting details**. If your server acce
 
 ![The Troubleshooting details page with the log of the device](/img/fliksos-trouble-report.webp)
 
+An administrator reads the reports in **Administration > TV boxes**, with the version and state of each device. What is watched is never shown.
+
 | It contains | It does not contain |
 |---|---|
 | Device model, system and app versions | Names of your Wi-Fi networks, network folders, disks and Bluetooth devices |

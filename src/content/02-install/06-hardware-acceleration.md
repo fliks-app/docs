@@ -17,6 +17,7 @@ it falls back to CPU (software) encoding. The probe order is fixed per platform:
 |---|---|
 | Linux | Intel QSV → VAAPI → NVIDIA NVENC → CPU |
 | Windows | Intel QSV → AMD AMF → NVIDIA NVENC → CPU |
+| Windows on ARM | Intel QSV → AMD AMF → NVIDIA NVENC → Media Foundation → CPU |
 | macOS | Apple VideoToolbox → CPU |
 
 You don't choose a path yourself; you give the server access to a device (see below) and it
@@ -26,11 +27,11 @@ qsv`, or `HW accel test failed: ...` with FFmpeg's reason), and the
 is actually using. Change the device setup, then restart the server so it probes again.
 
 :::details Which codecs each path encodes
-| Codec | CPU | Intel QSV | VAAPI | NVIDIA NVENC | AMD AMF | VideoToolbox |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|
-| H.264 | Yes | Yes | Yes | Yes | Yes | Yes |
-| HEVC | Yes | Yes | Yes | Yes | Yes | Yes |
-| AV1 | Yes | Yes | Yes | Yes | Yes | No |
+| Codec | CPU | Intel QSV | VAAPI | NVIDIA NVENC | AMD AMF | VideoToolbox | Media Foundation (Windows ARM64) |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| H.264 | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| HEVC | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| AV1 | Yes | Yes | Yes | Yes | Yes | No | No |
 
 A "Yes" means Fliks has an encoder for that path. Whether the hardware actually encodes a
 codec depends on the GPU generation (AV1 needs a recent one); when it can't, Fliks falls back.
@@ -88,8 +89,8 @@ image still pulls and runs fine, but every transcode falls back to CPU.
 ## Windows and macOS
 
 Both native builds detect hardware automatically at launch: QSV, AMF or NVENC on Windows
-(NVENC needs an NVIDIA driver `570` or newer), VideoToolbox on macOS. Nothing to configure; see
-[Windows](/install/windows) and [macOS](/install/macos).
+(NVENC needs an NVIDIA driver `570` or newer), Media Foundation on an ARM PC, VideoToolbox on macOS.
+Nothing to configure; see [Windows](/install/windows) and [macOS](/install/macos).
 
 :::details Pick a GPU on a multi-GPU host
 On a Linux host with more than one GPU, **Settings > Streaming** shows a **GPU device** picker

@@ -78,6 +78,10 @@ The **Fliks server** switch turns the server off. Its library and accounts are k
 
 ![The Delete the server? dialog with the Cancel and Delete buttons](/img/fliksos-host-delete.webp)
 
+## Video conversion is off
+
+Converting video is heavy work for a Raspberry Pi: on a Raspberry Pi 4 or 5, the server starts with **Video conversion** off. Films your screens can play as they are still work, as do films that only need their sound converted. To change it, open Fliks in a browser: [Streaming settings](/administration/streaming-settings#limit-video-conversion-on-a-small-server).
+
 ## Its own updates
 
 The server updates on its own, apart from fliksOS. It follows the same **Automatic updates** and early versions choices. See [Updates](/fliksos/updates).

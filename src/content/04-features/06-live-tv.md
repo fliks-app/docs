@@ -1,6 +1,6 @@
 ---
 title: Live TV
-description: Turn an existing IPTV subscription into another row of channels, with a program guide and the ability to pause and rewind live playback.
+description: Turn an existing IPTV subscription into another row of channels, with a program guide, recordings and the ability to pause and rewind live playback.
 ---
 
 > [!SUMMARY]
@@ -10,7 +10,7 @@ description: Turn an existing IPTV subscription into another row of channels, wi
 
 1. [Add a source](#add-an-iptv-source), your provider's playlist or account.
 2. [Enable the channels](#enable-and-manage-channels) you want: they arrive disabled.
-3. Optional: [add a program guide](#add-a-program-guide).
+3. Optional: [add a program guide](#add-a-program-guide), needed to [record](#record-a-program-or-a-series).
 
 Live TV turns an IPTV subscription you already pay for into a lineup with its own program guide.
 
@@ -165,13 +165,62 @@ it exempt from then on: the next sync won't restrict it again unless you recheck
 
 A live channel behaves like a recording that keeps growing: pause it and resume from the same
 spot, or jump back in 10-second steps to catch something you missed, then **Back to live**. How far
-back the buffer reaches is an admin setting (15 minutes by default) described below. There is no
-recording feature: nothing is kept once it leaves that buffer.
+back the buffer reaches is an admin setting (15 minutes by default) described below. Nothing is kept
+once it leaves that buffer: to keep a program, [record it](#record-a-program-or-a-series).
 
 > [!NOTE]
 > Timeshift only works when Fliks packages the stream itself. When a client plays the provider's
 > stream directly (the desktop app, Android TV, Samsung TVs and the Android app usually do),
 > there is no pause or rewind buffer.
+
+## Record a program or a series
+
+Record a program from the guide, then watch it from your library. Needs server 7.9.0.
+
+An administrator first chooses a **Series library** and a **Movie library** in **Settings > Live TV > Settings**, under **Recordings**. Until then, **Record** stays greyed out.
+
+1. Open **Live TV > Guide** and select a program.
+2. Choose **Record**, or **Record the series** for every episode to come.
+
+The programs of **On now** and the live player have a record button too. Fliks starts 2 minutes early and ends 5 minutes late.
+
+The **Recordings** tab lists what is in progress, upcoming, finished and failed, with your series.
+
+![The Recordings tab: a recording in progress with +15 min and Stop, two upcoming ones, then the recorded series](/img/livetv-recordings.webp)
+
+> [!NOTE]
+> A recording uses one connection of your provider. When none is free, it takes one from someone watching.
+
+:::details Every recording option
+**Options**, next to the record buttons:
+
+| Option | What it does |
+|---|---|
+| **Type** | **Automatic**, **Series** or **Movie**: which library the recording goes to. |
+| **Start early (min)** / **End late (min)** | The margins of this recording, from 0 to 240. |
+| **Any channel** | Series: record it whichever channel airs it. |
+| **New episodes only** | Series: skip reruns. Only shown when your guide marks new programs. |
+| **Episodes kept** | Series: older recorded episodes are deleted past that number. Empty keeps them all. |
+| **Delete once watched** | Series: delete a recorded episode once it has been watched. |
+
+- A series does not record again an episode already in your library.
+- A recording follows its program when the guide moves it.
+- **+15 min** extends a recording in progress. **Stop** ends it and keeps what was recorded; **Cancel recording** drops it.
+- When two people ask for the same program, it is recorded once.
+:::
+
+:::details Why a recording failed or is in conflict
+| Message | Why |
+|---|---|
+| **Conflict: no free connection** | More recordings at once than the source's **Max simultaneous streams**. It starts if another one frees its connection in time. |
+| **No signal** | The channel sent nothing during the program. |
+| **Missed** | The program was over before the recording could start, for example with the server off. |
+| **Disk full** | No room left on the library's disk. |
+| **Channel unavailable**, **Channel gone** | The channel was disabled, or deleted. |
+| **Restricted channel** | A channel of a [restricted group](#restrict-channel-groups-for-some-users) only records into the **Library for restricted channels**, which is not set. |
+
+**Retry** adds what was recorded to the library again, when there is something to add.
+:::
 
 ## Tune Live TV settings
 
@@ -188,6 +237,9 @@ recording feature: nothing is kept once it leaves that buffer.
 | Stale stream retention (days) | 7 | A stream absent from a sync for longer than this is deleted, along with any channel left with no stream. |
 | Provider slot release delay (seconds) | 15 | How long a just-closed upstream connection still counts against the source's max simultaneous streams limit. |
 | Fast zap mode | Automatic | Whether a channel switch re-encodes the stream (faster zapping, more CPU) or only repackages it. **Automatic** re-encodes only where hardware encoding is available; **Always on** and **Always off** force one or the other. |
+| Series library / Movie library | None | Where [recordings](#record-a-program-or-a-series) go. |
+| Library for restricted channels | None | Where recordings of restricted groups go. Only shown when a group is restricted. |
+| Start early (min) / End late (min) | 2 / 5 | The margins of a new recording. |
 
 > [!NOTE]
 > These are also readable and writable through the generic settings API (`GET`/`PUT
@@ -206,6 +258,7 @@ recording feature: nothing is kept once it leaves that buffer.
 | A sync suddenly returns under half the channels it had before | The scheduled refresh refuses it and keeps the previous lineup. Treated as a provider rate limit or an error page mistaken for the real playlist. The sync error explains why nothing changed. If the provider really dropped them, press **Sync now**: a manual sync takes the smaller lineup, and a channel unseen for `livetv_stale_stream_days` days is removed with its favorites. |
 | "has reached its limit of N simultaneous streams" | The source's max simultaneous streams cap is fully used, including connections that closed in the last few seconds (the slot release delay). Wait, close another stream from that source, or raise the limit. |
 | "Unable to start this channel." | Either the channel has no stream left, or every stream it has failed to open. Check the **Health** tab: each source's sync status, then channels sorted worst first with their failure count, and per stream, when it last worked and its last error. |
+| "A recording took this channel" | A recording needed the connection you were watching on. Raise the source's max simultaneous streams if your subscription allows more. |
 | No **Live TV** entry after a successful sync | New channels start disabled. Enable them on the **Channels** tab. |
 :::
 

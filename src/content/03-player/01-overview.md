@@ -55,7 +55,7 @@ Two more buttons appear only when they apply:
 
 - **Audio** (a headphones icon, next to **Subtitles**) when the file has more than one audio track.
 - **Next episode** (a skip-forward icon, left of **Subtitles**) when something is queued after
-  the current item: the next episode, the next item of a playlist.
+  the current item: a title of [your queue](/player/queue), the next episode, the next item of a playlist.
 
 Clicking the picture itself pauses and resumes. Double-clicking toggles fullscreen.
 
@@ -66,7 +66,8 @@ The gear opens a short menu.
 ![The Settings menu: Quality, Fill screen, Stats for nerds, Watch together and Open media](/img/player-menu-settings.webp)
 
 - **Quality** opens the quality list. See [Quality and stats](/player/quality-and-stats).
-- **Queue** appears when several items are queued (a playlist, a series): jump to any of them.
+- **Queue** appears when something comes next: [your queue](/player/queue) first, then the rest of
+  the playlist or the series. Jump to any of them.
 - **Fill screen** crops the picture to fill the window instead of leaving black bars.
 - **Stats for nerds** shows the technical overlay.
 - **Watch together** starts a [watch party](/features/watch-party).

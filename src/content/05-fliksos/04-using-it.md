@@ -138,6 +138,12 @@ After a while without a button, the screen saver shows a picture and the time. L
 
 fliksOS shows up in your other Fliks apps as a device you can [control from a distance](/features/pairing-and-remote-control): start a film or music from your phone, then pause, seek or change the volume.
 
+## Use your phone as the remote
+
+While the TV is in use, a remote icon shows in the top bar of the Fliks app on your phone, signed in to the same account. It has the arrows, **OK**, **Back**, **Home**, playback, volume and a **Keyboard** button.
+
+When you type on the TV, a text field opens on your phone if it is on the same network. Passwords are still typed on the TV.
+
 ## See also
 
 - [TV apps and channels](/fliksos/tv-apps)

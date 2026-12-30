@@ -206,7 +206,7 @@ Click a library in the left sidebar (under **LIBRARY**) to open its grid.
 - The sort menu next to the item count orders the grid by title, release date, date added or TMDB
   rating, and the arrow beside it flips ascending and descending. A book library sorts by author,
   series, publication date or progress instead.
-- The search box filters the grid by title.
+- The search box filters the grid. The closest titles come first (**Relevance**); pick another sort if you prefer.
 - The **Filters** button (the sliders icon, right of the search box) narrows the grid.
 - The A to Z strip at the right edge jumps to a letter when the grid is sorted by title.
 - A bottom line totals titles, files and monitored titles.
@@ -226,7 +226,7 @@ and, on hover, an **Actions** button.
 
 ![The Actions menu of a card in the library grid](/img/library-card-actions.webp)
 
-The card menu has **Play**, **Open**, **Recommend**, **Like**, **Add to list**, **Mark as
+The card menu has **Play**, **Open**, **Recommend**, **Like**, **Add to queue**, **Add to list**, **Mark as
 watched**, and the **Metadata** and **Files** submenus. The full set is on the title's page.
 
 ## The title page and its actions
@@ -253,6 +253,7 @@ The **More** menu holds everything else.
 | **Watch together** | Start a [watch party](/features/watch-party) on this title |
 | **Like** | Add it to your favorites |
 | **Download** | Save it for [offline](/features/offline-downloads) playback |
+| **Add to queue** | Watch it next, see [The video queue](/player/queue) |
 | **Add to list** | Add it to a [playlist](/features/playlists), or create one on the spot |
 | **Mark as watched** | Flip the watched state (it reads **Mark as unwatched** once watched) |
 | **Edit subtitles** | Open the subtitle manager, see [Subtitles](/features/subtitles) |

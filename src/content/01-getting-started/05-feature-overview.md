@@ -17,11 +17,13 @@ conventions for **Settings > X**, **App settings > X** and **Account settings > 
 | Speed, quality, stats overlay | Player, **Speed** and **Settings** | [Quality and stats](/player/quality-and-stats) |
 | Keyboard shortcuts, touch gestures | Player | [Keyboard and gestures](/player/keyboard-and-gestures) |
 | Skip intro and credits, next episode | Player, bottom right of the picture | [Player overview](/player/overview), [Playback](/features/playback) |
+| Video queue | Title menu, **Add to queue**; top bar, **Queue** | [The video queue](/player/queue) |
 | Play on another device, Chromecast | Player, **Play on another device** | [Casting and other devices](/player/casting-and-other-devices) |
 | Remote control and TV pairing | User menu, **Login requests**; **App settings > Remote control** | [Pairing and remote control](/features/pairing-and-remote-control) |
 | Watch parties | Home, **New party**; player, **Settings > Watch together** | [Watch party](/features/watch-party) |
 | Offline downloads | Title page, **More > Download**; sidebar, **Downloads** | [Offline downloads](/features/offline-downloads) |
 | Live TV | **Settings > Live TV** to add a source | [Live TV](/features/live-tv) |
+| Record live TV | **Live TV > Guide**, **Record** | [Record a program or a series](/features/live-tv#record-a-program-or-a-series) |
 
 ## Library and media
 
@@ -51,6 +53,7 @@ conventions for **Settings > X**, **App settings > X** and **Account settings > 
 | Users, roles, permissions | **Users**, **Roles** | [Users and permissions](/administration/users-and-permissions) |
 | Single sign-on | **Single sign-on** | [Single sign-on](/administration/single-sign-on) |
 | Streaming, transcoding, hardware | **Streaming**, **Video activity** | [Streaming and transcoding](/features/streaming-and-transcoding), [Transcoding dashboard](/administration/transcoding-dashboard) |
+| Cap video conversion on a small server | **Streaming**, **Video conversion** | [Streaming settings](/administration/streaming-settings#limit-video-conversion-on-a-small-server) |
 | Playback quality reports | **Playback quality** | [Playback quality](/administration/playback-quality) |
 | Plugins | **Plugins** | [Plugins](/administration/plugins) |
 | Library cleanup rules | **Cleanup** | [Library cleanup](/administration/library-cleanup) |

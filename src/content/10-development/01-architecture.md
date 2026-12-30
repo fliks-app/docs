@@ -61,7 +61,7 @@ The server crate's modules live under `server/crates/server/src/`; each has a sp
 | `profiles`, `requests` | Quality and language profiles, custom formats, user media requests and auto-approval rules. |
 | `playback`, `stream`, `presence`, `qoe` | Playback state and history; the playback decision and session control plane over the engine; live sessions reported by the engine; playback quality tracking. |
 | `subtitles` | Subtitle search/download providers, audio-based re-sync, OCR, and translation providers. |
-| `livetv` | IPTV (M3U / Xtream) channels, EPG parsing, live sessions with a rewind buffer. |
+| `livetv` | IPTV (M3U / Xtream) channels, EPG parsing, live sessions with a rewind buffer, recordings. |
 | `playlists`, `social`, `party`, `remote` | Playlists and the autoplay queue, follows and recommendations, watch parties, and remote control ("play on this device"). |
 | `events`, `jobs`, `notifications` | The SSE event bus and activity registry, scheduled jobs and the commands history, and notification connections. |
 | `settings`, `system` | The key/value store behind the admin Settings pages and the setup checklist; health, version and update check, backups, logs. |

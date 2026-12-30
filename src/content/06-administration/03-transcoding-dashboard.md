@@ -40,7 +40,7 @@ Three buttons at the bottom of each card, all sent to the playing client:
   or not enough data); expand it for the reasons, throughput, bitrate, buffer, dropped frames,
   decoder, transcode speed, engine, CMCD, stalls and the last stall. Hidden when collection is off.
   See [Playback quality](/administration/playback-quality).
-- **Hardware path**: on a transcoded video line, which of CPU, QSV, VAAPI, NVENC, AMF or
+- **Hardware path**: on a transcoded video line, which of CPU, QSV, VAAPI, NVENC, AMF, Media Foundation or
   VideoToolbox (shown as "Apple VT") is doing the encoding. See
   [Hardware acceleration](/install/hardware-acceleration) for what each of those means.
 :::

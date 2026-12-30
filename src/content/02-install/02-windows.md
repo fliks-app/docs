@@ -18,7 +18,8 @@ other install method.
 
 Download the installer from the
 [latest release](https://github.com/fliks-app/fliks/releases) (the
-`Fliks-Server-<version>-Setup.exe` asset) and run it. It needs 64-bit Windows 10 or 11. It
+`Fliks-Server-<version>-Setup.exe` asset, or `Fliks-Server-<version>-arm64-Setup.exe` for a PC with
+an ARM processor) and run it. It needs 64-bit Windows 10 or 11. It
 installs per-user, with no administrator prompt, into `%LOCALAPPDATA%\FliksServer`.
 
 If SmartScreen warns that the app is unrecognized, choose **More info > Run anyway**.
@@ -30,6 +31,12 @@ If SmartScreen warns that the app is unrecognized, choose **More info > Run anyw
 4. Hardware transcoding is auto-detected, in this order: **QSV > AMF > NVENC > CPU**. NVENC needs
    an NVIDIA driver `570` or newer; on an older driver it's skipped and NVIDIA hardware falls back
    to CPU. AMD runs a full GPU pipeline (D3D11 decode, scale, AMF encode) on the bundled FFmpeg.
+:::
+
+:::details On a PC with an ARM processor
+Video is converted on the GPU through Media Foundation, in 8-bit H.264 and HEVC. HDR is converted to
+SDR. About four 4K conversions fit on the GPU at once, the next ones use the CPU. Karaoke is not
+available. The ARM version only updates to ARM versions.
 :::
 
 :::details Tray menu actions

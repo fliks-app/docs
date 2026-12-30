@@ -1,6 +1,6 @@
 ---
 title: Streaming settings
-description: Settings > Streaming field by field - Auto quality, segments, black bars, throttling, presets, tone mapping and the transcode cache.
+description: Settings > Streaming field by field - video conversion, Auto quality, segments, black bars, throttling, presets, tone mapping and the transcode cache.
 ---
 
 > [!SUMMARY]
@@ -12,6 +12,21 @@ Open **Advanced > Streaming** (scroll the sidebar down) and change a field, here
 
 ![Opening Advanced > Streaming and a field to change](/img/admin-streaming-3-save-anim.webp)
 
+## Limit video conversion on a small server
+
+A small server may be too slow to convert video while someone watches. **Video conversion**, the first field, caps it at 1080p, 720p or 480p, or turns it **Off**. Needs server 7.9.0.
+
+![The Video conversion field set to Up to 720p](/img/admin-streaming-video-conversion.webp)
+
+Files that need no video conversion still play, whatever their resolution. So do files that only need another container or another sound format.
+
+:::details What changes with a limit or Off
+- With **Off**, a film or a channel that needs its video converted does not start: "This server can't convert this video."
+- An image subtitle (PGS, VobSub) that would need a conversion is dropped, and the film plays without it.
+- With **Off**, the fields that only concern conversion are hidden. They keep their values.
+- The limit also applies to playback nodes, not to [optimizations](/administration/optimization).
+:::
+
 ## Fields
 
 :::details Every field: Auto quality and segment duration
@@ -19,6 +34,7 @@ Open **Advanced > Streaming** (scroll the sidebar down) and change a field, here
 
 | Field | Default | What it does |
 |---|---|---|
+| **Video conversion** | **Unlimited** | See [above](#limit-video-conversion-on-a-small-server). |
 | **"Auto" quality behavior** | **Direct Play prioritized (recommended for NAS)** | Defines what the **Auto** quality does. Explicit quality choices are not affected: **Original** stays in Direct Play if the device is compatible. **Direct Play prioritized**: the original file is sent untouched when the device can play it (near-zero load, but no bitrate adaptation; pick a lower quality by hand on a slow link). **Adaptive streaming prioritized (ABR)**: every **Auto** playback is transcoded to adaptive HLS that follows the network in real time, so reserve it for servers with hardware acceleration. |
 | **Segment duration** | 3s | Choices 2s, 3s, 4s, 6s. Shorter segments start faster but cost more HTTP requests. |
 :::

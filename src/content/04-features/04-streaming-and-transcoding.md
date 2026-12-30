@@ -27,6 +27,8 @@ These always force a transcode, whatever the codec:
 - An interlaced video.
 - A quality lower than the source.
 
+An administrator can cap video conversion or turn it off: see [Limit video conversion](/administration/streaming-settings#limit-video-conversion-on-a-small-server).
+
 The player's **Stats for nerds** overlay shows which method is active and why: see [Quality and stats](/player/quality-and-stats).
 
 ## Picking a quality
@@ -81,7 +83,7 @@ switchable rendition, so changing the audio track mid-playback doesn't restart t
 
 :::details Hardware acceleration and GPU choice
 Encoding happens on whichever hardware path the server finds at startup (Intel QSV, VAAPI, NVIDIA
-NVENC, AMD AMF or Apple VideoToolbox, depending on the platform), with a plain CPU encode as the
+NVENC, AMD AMF, Media Foundation on Windows ARM or Apple VideoToolbox, depending on the platform), with a plain CPU encode as the
 fallback if nothing else works. [Hardware acceleration](/install/hardware-acceleration) has the
 probe order per platform, which codecs each path encodes, and how to give the server access to a
 GPU.
