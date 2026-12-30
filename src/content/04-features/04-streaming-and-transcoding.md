@@ -63,7 +63,7 @@ base layer, is always converted unless your device can play Dolby Vision itself.
 When none of that is possible, HDR is tone-mapped down to SDR instead, so the picture still looks
 right rather than washed out or over-bright on a screen that can't display HDR. Which tone-mapping
 method runs (**HDR → SDR tone-mapping algorithm**, Auto by default) and the curve it uses (**HDR →
-SDR tone-map curve**, `hable` by default) are admin settings under **Settings > Streaming**, and a
+SDR tone-map curve**, `mobius` by default) are admin settings under **Settings > Streaming**, and a
 desktop client with its own tone-mapping capability (see [Desktop](/clients/desktop)) can ask the
 server to skip this step and hand over the untouched HDR stream instead. A viewer can also force
 the SDR conversion for their own device with **Disable HDR** in **App settings > Playback**.
