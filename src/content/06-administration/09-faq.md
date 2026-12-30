@@ -68,7 +68,7 @@ See [My GPU isn't used for transcoding](/getting-started/common-problems#my-gpu-
 
 ### Does Fliks support 4K and HDR?
 
-Yes. Direct Play and Direct Stream pass HDR through; for a screen that can't show it, HDR10, HLG and Dolby Vision are tone-mapped to SDR. An HDR-preserving transcode needs HEVC on Intel QSV or NVIDIA NVENC, or AV1 on NVENC. See [HDR and Dolby Vision](/features/streaming-and-transcoding#hdr-and-dolby-vision).
+Yes. Direct Play and Direct Stream pass HDR through; on a screen without HDR, HDR10, HLG and Dolby Vision are tone-mapped to SDR. On an HDR screen without Dolby Vision, a Dolby Vision file plays in HDR10 or HLG when the file or the server allows it, in SDR otherwise. An HDR-preserving transcode needs HEVC on Intel QSV or NVIDIA NVENC, or AV1 on NVENC. See [HDR and Dolby Vision](/features/streaming-and-transcoding#hdr-and-dolby-vision).
 
 ## Accounts and access
 
