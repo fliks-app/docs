@@ -17,6 +17,7 @@ what you are watching.
 |---|---|
 | **This device** | Plays here. The entry that is highlighted is where the video is playing now. |
 | **Chromecast...** | Opens the browser's own picker of Chromecasts on your network. |
+| **AirPlay** | On iPhone and iPad: plays on an Apple TV, a Mac or an AirPlay TV. |
 | A device name (for example a phone or a TV) | Another Fliks screen signed in to your account. Pick it and the playback moves there. |
 
 The same icon is in the top bar of the title pages, so you can choose the screen before pressing
@@ -31,6 +32,10 @@ play. On a phone, the list opens as a sheet from the bottom.
 - **Another Fliks screen.** The title opens on that device, and your player controls it: play,
   pause, seek, volume, next episode, quality, audio and subtitle tracks. Controlling someone else's
   device needs a code: see [Pairing and remote control](/features/pairing-and-remote-control#play-on-another-of-your-devices-remote-control).
+  Send another title to a screen that is already playing and it switches in place, without leaving
+  fullscreen.
+- **AirPlay.** The video keeps playing on the AirPlay screen when you leave the player. Control it
+  from the bar at the bottom of the app.
 
 To bring the playback back, open the list again and choose **This device**.
 

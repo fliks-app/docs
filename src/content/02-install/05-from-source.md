@@ -69,7 +69,7 @@ committed query cache instead of a live database.
 ## Get the engine
 
 `engine.lock` names the engine release this version expects. Download that release's binary for
-your platform (`linux-x64`, `linux-arm64`, `darwin-arm64` or `windows-x64`):
+your platform (`linux-x64`, `linux-arm64`, `darwin-arm64`, `windows-x64` or `windows-arm64`):
 
 ```bash
 version=$(sed -n 's/^version=//p' engine.lock)

@@ -20,6 +20,7 @@ Home** (this is remembered per device, not per account). You can also click the 
 | Member recommendations | Titles other users sent you directly, see [Sharing and social](/features/sharing-and-social) |
 | Libraries | One card per library you can access |
 | Continue watching | Movies you're partway through, plus the next episode to watch for each series you've started |
+| Queue | The titles waiting in [your queue](/player/queue). Hidden by default |
 | Recommendations | Personalised suggestions based on your own watch history, see below |
 | My favorites | Titles, seasons and episodes you've liked |
 | Recently added | The newest arrivals across your libraries |

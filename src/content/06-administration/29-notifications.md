@@ -111,6 +111,7 @@ more try 5 seconds later.
 | | `download.complete` | Download complete |
 | Subtitles | `subtitle.downloaded`, `subtitle.upgraded`, `subtitle.failed`, `subtitle.synced` | Subtitle downloaded, upgraded, failed, synced, with the language |
 | Live TV | `livetv.account_expiring`, `livetv.account_expired` | A source's account expires soon, or has expired |
+| | `livetv.recording_completed`, `livetv.recording_failed` | A recording is ready to watch, or could not be made |
 | | `livetv.adult_guard_failed` | The adult-group restriction pass failed for a source |
 | Cleanup | `media.leaving_soon` | A title will be removed soon, with the days left |
 | | `media.cleaned_up` | A title was cleaned up |

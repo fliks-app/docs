@@ -89,7 +89,7 @@ The available permissions (the label the role editor shows is in brackets):
 | `media.edit` (Edit media) | Edit media metadata. |
 | `media.delete` (Delete media) | Delete media. |
 | `media.grab` (Download releases) | Manually trigger a download for a release. |
-| `livetv.read` (Watch Live TV) | See and watch Live TV. |
+| `livetv.read` (Watch Live TV) | See, watch and [record](/features/live-tv#record-a-program-or-a-series) Live TV. |
 | `requests.create` (Create requests) | Request a title that isn't in the library yet, and edit or cancel your own requests while they're pending. |
 | `requests.manage` (Manage requests) | Approve, decline, or edit anyone's requests. |
 | `parties.create` (Create parties) | Create [watch parties](/features/watch-party) and manage your own. |

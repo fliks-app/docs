@@ -47,6 +47,13 @@ party; everyone else leaves it.
 Video plays through the system player (standard scrubbing bar, info panel, audio and subtitle
 pickers), plus Fliks' skip-intro button and a next-episode prompt with autoplay.
 
+:::details The queue on Apple TV
+**Add to queue** is in the menu of a film, a series, a season or an episode (long press). The
+**Queue** button shows up in the side bar, under **Playlists**, as soon as something waits: play,
+move up or down, remove, clear or watch together. In the player, swipe down and open the **Queue**
+tab. It is [the same queue](/player/queue) as on your other devices.
+:::
+
 :::details Remote control latency
 The app keeps no open connection to the server, so [remote control](/features/pairing-and-remote-control) commands sent to it are picked up every 2 seconds rather than instantly.
 :::

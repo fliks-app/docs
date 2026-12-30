@@ -27,6 +27,8 @@ These always force a transcode, whatever the codec:
 - An interlaced video.
 - A quality lower than the source.
 
+An administrator can cap video conversion or turn it off: see [Limit video conversion](/administration/streaming-settings#limit-video-conversion-on-a-small-server).
+
 The player's **Stats for nerds** overlay shows which method is active and why: see [Quality and stats](/player/quality-and-stats).
 
 ## Picking a quality

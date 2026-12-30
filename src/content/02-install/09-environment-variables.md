@@ -87,6 +87,8 @@ gets a muted note.
 | `PORT` | `4848` | The public port, the one the engine listens on (the server itself sits behind it on `4849`). In Docker it's the port inside the container: change the host side of `ports:` instead. |
 | `SERVE_STATIC_PATH` | `/app/client` in Docker, unset otherwise | Folder holding the built web client, served on the same port as the API. Unset, there's no web UI. |
 | `CORS_ORIGIN` | the two local dev-server origins | Comma-separated list of web origins allowed to call the API; setting it replaces the dev defaults. Native app origins (`capacitor://localhost`, etc.) are always allowed regardless of this setting. |
+| `FLIKS_SETUP_CODE` | unset | A code asked when creating the first administrator, so nobody else on the network can do it before you. |
+| `FLIKS_BROWSE_ROOT` | the root of the disk | The folder where the folder picker opens. It is not an access limit. |
 | `JWT_SECRET` | auto-generated | The token-signing key. Left unset, Fliks generates one into the config directory on first boot and reuses it; set it yourself only if you need a fixed value across a manual multi-instance setup. |
 | `JWT_EXPIRATION` | `1h` | How long an access token stays valid before it's silently renewed via the refresh token; you won't notice it as a logout. Use a number plus `d`, `h`, `m` or `s`: the same value also sets the access cookie's lifetime. |
 | `REFRESH_TOKEN_TTL_DAYS` | `60` | How long a login stays valid without re-entering credentials. |
