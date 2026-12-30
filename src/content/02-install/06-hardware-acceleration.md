@@ -27,7 +27,7 @@ qsv`, or `HW accel test failed: ...` with FFmpeg's reason), and the
 is actually using. Change the device setup, then restart the server so it probes again.
 
 :::details Which codecs each path encodes
-| Codec | CPU | Intel QSV | VAAPI | NVIDIA NVENC | AMD AMF | VideoToolbox | Media Foundation |
+| Codec | CPU | Intel QSV | VAAPI | NVIDIA NVENC | AMD AMF | VideoToolbox | Media Foundation<br>(Windows ARM64) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | H.264 | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
 | HEVC | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
