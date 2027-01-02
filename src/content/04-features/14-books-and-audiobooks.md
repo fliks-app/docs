@@ -105,7 +105,7 @@ the home page and stay out of **Continue watching**.
 ## E-readers and reading apps
 
 - **Send to...** mails a book to a Kindle, a PocketBook or any address that accepts attachments.
-  An administrator sets up outgoing mail in **Settings > Outgoing mail**, then each user adds
+  An administrator sets up [outgoing mail](/administration/email), then each user adds
   their device in **Account settings > E-mail devices**. For a Kindle, first approve the server's
   sender address in your Amazon account.
 - **Account settings > Devices** creates a token per e-reader or reading app. It enables Kobo

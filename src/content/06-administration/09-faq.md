@@ -14,7 +14,7 @@ No. Docker is recommended, but native builds exist for [Windows](/install/window
 
 ### I forgot the admin password and it's my only admin account. What now?
 
-There is no "forgot password" flow. Another account with `users.manage` and `settings.access` can set you a new password in **Settings > Users**. A [backup](/administration/backups) holds the same password, so it won't help.
+If [outgoing mail](/administration/email#let-users-reset-a-forgotten-password) is set up and your account has an e-mail address, click **Forgot password?** on the login screen. Otherwise, another account with `users.manage` and `settings.access` can set you a new password in **Settings > Users**. A [backup](/administration/backups) holds the same password, so it won't help.
 
 :::details With no other admin: write a new password hash into the database
 On the Docker setup from [Docker](/install/docker), open the database with `docker compose exec postgres psql -U fliks -d fliks`, then run this with your username and a temporary password. `pgcrypto` produces the bcrypt hash and the last line removes it again:

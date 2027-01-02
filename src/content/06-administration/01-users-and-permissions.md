@@ -96,7 +96,7 @@ The available permissions (the label the role editor shows is in brackets):
 | `parties.read_public` (View public parties) | See and join public watch parties. |
 | `parties.manage` (Manage parties) | Manage every party, whoever hosts it. Includes the two permissions above. |
 | `subtitles.manage` (Manage subtitles) | Add, edit and delete subtitle files on a title. Subtitle providers and translation settings are admin pages, so they need `settings.access`. |
-| `books.email` (Mail books to e-readers) | Send a book to an e-reader by mail. Needs [Outgoing mail](/administration/settings#settings) to be set up. |
+| `books.email` (Mail books to e-readers) | Send a book to an e-reader by mail. Needs [Outgoing mail](/administration/email) to be set up. |
 | `queue.manage` (Manage the download queue and history) | See and act on the download queue and its history. |
 | `settings.access` (Settings access) | Open the Administration area at all, and change every setting in it: libraries, profiles, subtitle and translation providers, Live TV, plugins, and so on. |
 | `users.manage` (Manage users) | Create, edit, disable and delete user accounts. Picking a user's role also needs `roles.manage`. |
