@@ -20,7 +20,8 @@ const SYNONYMS: Record<string, string[]> = {
   musique: ['music'], parole: ['lyrics'], sauvegarde: ['backup'], traduire: ['translate'],
   traduction: ['translate'], qualite: ['quality'], langue: ['language'], chaine: ['channel', 'live'],
   tele: ['tv'], affiche: ['poster', 'artwork'], pochette: ['cover', 'artwork'], lent: ['buffering', 'transcode'],
-  saccade: ['buffering', 'stutter'], livre: ['book'], extension: ['plugin'],
+  saccade: ['buffering', 'stutter'], livre: ['book'], oublie: ['forgotten', 'reset'],
+  courriel: ['mail'], gmail: ['mail'], smtp: ['mail'], extension: ['plugin'],
 };
 
 /** Accents and a plural `s` don't change which synonyms apply. */

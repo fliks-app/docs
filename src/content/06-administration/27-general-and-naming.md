@@ -4,7 +4,7 @@ description: The first three pages of the Settings group - General, Naming and O
 ---
 
 > [!SUMMARY]
-> Three pages: **Settings > General** (server name, public address, metadata language), **Naming** (how renamed files are called) and **Outgoing mail** (sending books to e-readers). A watch-only setup rarely needs them: set the **Public address** if Chromecast fails behind a proxy, and open **Naming** only if Fliks renames files.
+> Three pages: **Settings > General** (server name, public address, metadata language), **Naming** (how renamed files are called) and **Outgoing mail** (the account that sends e-mails). A watch-only setup rarely needs them: set the **Public address** if Chromecast fails behind a proxy, and open **Naming** only if Fliks renames files.
 
 ## General
 
@@ -122,24 +122,7 @@ Tokens: `{Artist Name}`, `{Artist SortName}`, `{Album Title}`, `{Release Year}`,
 
 ## Outgoing mail
 
-The SMTP account the server uses to send books to e-readers (see [Books and audiobooks](/features/books-and-audiobooks)). Leave it empty if you do not use that.
-
-Open **Settings > Outgoing mail**, fill the account, **Save**, then send yourself a test message with **Send test**.
-
-![Opening Settings > Outgoing mail and the Send test button](/img/admin-mail-2-test-anim.webp)
-
-![The Outgoing mail page](/img/admin-mail-page.webp)
-
-:::details Every field of the mail account
-| Field | Meaning |
-|---|---|
-| **Host**, **Port** | The SMTP server. |
-| **Security** | **STARTTLS (required)**, **TLS (implicit)** or **None (plain text)**. Certificates are always checked, and without TLS the server refuses to send a username. |
-| **Sender** | The From address. |
-| **Username**, **Password** | Optional login. A stored password shows "A password is set"; leave it blank to keep it. |
-| **Size limit (MB)** | The largest attachment the server will send. |
-| **Send a test message** | **Send to** an address, then **Send test**. Sends a short message so you can check the account. |
-:::
+The account the server sends its e-mails from: your Gmail account or a mail server. It lets users reset a forgotten password and send books to an e-reader. Everything is on its own page: [E-mail](/administration/email).
 
 ## See also
 

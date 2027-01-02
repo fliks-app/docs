@@ -29,7 +29,7 @@ The entry needs the `settings.access` permission and never shows on a TV. These 
 | [General](/administration/general-and-naming#general) | Setup checklist, server name, **Public address**, login user list, metadata language, import automation. |
 | [Libraries](/features/libraries) | Add, edit or remove libraries and who can access them. |
 | [Naming](/administration/general-and-naming#naming) | Templates used to rename imported files. |
-| [Outgoing mail](/administration/general-and-naming#outgoing-mail) | The SMTP account used to send books to e-readers. |
+| [Outgoing mail](/administration/email) | The Gmail account or mail server used for forgotten passwords and books sent to e-readers. |
 
 ## Media
 
